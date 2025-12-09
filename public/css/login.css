@@ -1,0 +1,87 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%); /* Soft gradient background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Login Container - The "Box" */
+        .login-container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px; /* Softer rounded corners */
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* More prominent, soft shadow */
+            width: 100%;
+            max-width: 350px; /* Slightly wider */
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .login-container:hover {
+            transform: translateY(-5px); /* Subtle lift on hover */
+        }
+
+        .login-container h2 {
+            margin-bottom: 30px;
+            color: #333;
+            font-size: 28px;
+            font-weight: 600; /* Bolder header */
+        }
+
+        /* Form Group Styling */
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 400;
+        }
+
+        /* Input Fields */
+        .form-group input[type="text"],
+        .form-group input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd; /* Thicker, defined border */
+            border-radius: 8px; /* Slightly more rounded inputs */
+            font-size: 16px;
+            box-sizing: border-box; /* Include padding in width */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="password"]:focus {
+            border-color: #9face6; /* Highlight border on focus */
+            box-shadow: 0 0 8px rgba(159, 172, 230, 0.5); /* Subtle glow on focus */
+            outline: none;
+        }
+
+        /* Submit Button */
+        .form-group input[type="submit"] {
+            background: linear-gradient(45deg, #9face6 0%, #74ebd5 100%); /* Gradient button */
+            color: white;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 10px;
+            box-shadow: 0 4px 15px rgba(159, 172, 230, 0.4); /* Button shadow */
+            transition: all 0.3s ease;
+        }
+
+        .form-group input[type="submit"]:hover {
+            background: linear-gradient(45deg, #74ebd5 0%, #9face6 100%); /* Reverse gradient on hover */
+            box-shadow: 0 6px 20px rgba(159, 172, 230, 0.6);
+            transform: translateY(-2px); /* Slight lift */
+        }
